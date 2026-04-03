@@ -1,20 +1,48 @@
 # open_
 
-`open_` is an Android Studio project that wraps web content in a WebView-based mobile app and includes local image assets.
+`open_` is an Android Studio project that wraps web content inside a WebView-based mobile application.
 
-## Install
+## Overview
 
-Open the project in Android Studio and sync Gradle, or use:
+The repository contains the Android project, a standalone HTML prototype, and image assets used by the app.
+
+## Project Structure
+
+```text
+open_/
+|-- app/
+|   `-- src/main/
+|       |-- java/
+|       `-- res/
+|-- photos/
+|-- index (2).html
+|-- build.gradle.kts
+`-- README.md
+```
+
+## Requirements
+
+- Android Studio
+- Android SDK
+
+## Installation
+
+Open the project in Android Studio and let Gradle sync, or build from the command line:
 
 ```bash
 gradlew.bat assembleDebug
 ```
 
-## Use
+## Running The Project
 
-Run the `app` module on an Android device or emulator.
+Install and run the `app` module on a device or emulator:
+
+```bash
+gradlew.bat installDebug
+```
 
 ## How It Works
 
-- `MainActivity.java` hosts a WebView
-- the repo also contains a standalone HTML prototype and local photo assets
+- `MainActivity.java` hosts the WebView-based app shell
+- `index (2).html` acts as a standalone prototype or content source
+- `photos/` contains local image assets used by the project
